@@ -1,0 +1,55 @@
+{
+  "network": "sepolia",
+  "verifier": "0x3D0214eB025E2357B52B7620Bde841D4eEE1D971",
+  "wallet": "0x0bb546d27029f2473950a92A850C277961374AF6",
+  "timestamp": "2026-02-02T05:47:02.638Z"
+}
+
+{/*// PS E:\ZKwallet> npx hardhat run scripts/deploy.js --network sepolia
+// [dotenv@17.2.3] injecting env (2) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+// [dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+// ═══════════════════════════════════════════════════════════
+// 🚀 ZK Tap and Pay Wallet Deployment
+// ═══════════════════════════════════════════════════════════
+
+// 📍 Deploying from account: 0x1Cf894475a31f06af39c2d2dbBEACf6E9536128E
+// 💰 Account balance: 1.119430249671768205 ETH
+
+// 📝 Step 1/2: Deploying Groth16Verifier...
+// ✅ Groth16Verifier deployed to: 0x782A0211B5452670A25E8A4cA8Df23514252265f
+// ⛽ Gas used: ~ 317795 
+
+// 📝 Step 2/2: Deploying ZKTapWallet...
+// ✅ ZKTapWallet deployed to: 0x2995FFF48F2a05912B7a381D08E04D2FAA535C31
+// ⛽ Gas used: ~ 656365 
+
+// 🔍 Verifying deployment...
+// Verifier in wallet contract: 0x782A0211B5452670A25E8A4cA8Df23514252265f
+// Matches deployed verifier: ✅ YES 
+
+// ═══════════════════════════════════════════════════════════
+// 📋 DEPLOYMENT SUMMARY
+// ═══════════════════════════════════════════════════════════
+// Network:               sepolia
+// Chain ID:              11155111n
+// Deployer:              0x1Cf894475a31f06af39c2d2dbBEACf6E9536128E
+// Groth16Verifier:       0x782A0211B5452670A25E8A4cA8Df23514252265f
+// ZKTapWallet:           0x2995FFF48F2a05912B7a381D08E04D2FAA535C31
+// ═══════════════════════════════════════════════════════════
+
+// 💾 Deployment info saved to: deployments/deployment-sepolia-1770290380395.json
+// 💾 Latest addresses saved to: deployments/latest.json
+
+// ═══════════════════════════════════════════════════════════
+// 📝 VERIFY CONTRACTS ON BLOCK EXPLORER
+// ═══════════════════════════════════════════════════════════
+
+// Run these commands to verify:
+
+// npx hardhat verify --network sepolia 0x782A0211B5452670A25E8A4cA8Df23514252265f
+// npx hardhat verify --network sepolia 0x2995FFF48F2a05912B7a381D08E04D2FAA535C31 0x782A0211B5452670A25E8A4cA8Df23514252265f 
+
+
+// ✅ Deployment complete!
+
+// PS E:\ZKwallet> */}}
